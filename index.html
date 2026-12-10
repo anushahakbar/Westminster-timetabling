@@ -253,7 +253,6 @@ body{
   display:none!important;
 }
 
-
 /* WEEK VIEW */
 
 .weekwrap{
@@ -323,7 +322,6 @@ body{
 .wkcol .event b{
   font-size:11px;
 }
-
 
 /* MONTH VIEW */
 
@@ -396,7 +394,6 @@ body{
   background:transparent;
 }
 
-
 /* SEMESTER VIEW */
 
 .sem{
@@ -446,7 +443,6 @@ body{
   background:#edf0f2;
   color:#52616f;
 }
-
 
 /* MOBILE */
 
@@ -503,41 +499,21 @@ body{
     WESTMINSTER<small>▦</small>
   </div>
 
-  <button class="menu">
-    ≡
-  </button>
+  <button class="menu">≡</button>
 
 </header>
 
-
 <main class="app">
-
 
   <div class="toolbar">
 
-    <button class="btn active" data-view="day">
-      Day
-    </button>
-
-    <button class="btn" data-view="week">
-      Week
-    </button>
-
-    <button class="btn" data-view="month">
-      Month
-    </button>
-
-    <button class="btn" data-view="semester">
-      Semester
-    </button>
-
-    <button class="btn today" id="today">
-      Today
-    </button>
+    <button class="btn active" data-view="day">Day</button>
+    <button class="btn" data-view="week">Week</button>
+    <button class="btn" data-view="month">Month</button>
+    <button class="btn" data-view="semester">Semester</button>
+    <button class="btn today" id="today">Today</button>
 
   </div>
-
-
 
   <!-- DAY -->
 
@@ -548,49 +524,27 @@ body{
       <div class="bluebar">
 
         <div class="side">
-
-          <button class="circle" id="prev">
-            ←
-          </button>
-
-          <button class="circle small" id="pick">
-            ▦
-          </button>
-
+          <button class="circle" id="prev">←</button>
+          <button class="circle small" id="pick">▦</button>
         </div>
 
-
         <div class="side">
-
-          <button class="circle small" id="toWeek">
-            ▦
-          </button>
-
-          <button class="circle" id="next">
-            →
-          </button>
-
+          <button class="circle small" id="toWeek">▦</button>
+          <button class="circle" id="next">→</button>
         </div>
 
       </div>
 
-
       <div class="datebar" id="dayDate"></div>
 
-
       <div class="daygrid">
-
         <div class="times" id="times"></div>
-
         <div class="hours" id="hours"></div>
-
       </div>
 
     </div>
 
   </section>
-
-
 
   <!-- WEEK -->
 
@@ -601,40 +555,22 @@ body{
       <div class="bluebar">
 
         <div class="side">
-
-          <button class="circle" id="prevW">
-            ←
-          </button>
-
-          <button class="circle small">
-            ▦
-          </button>
-
+          <button class="circle" id="prevW">←</button>
+          <button class="circle small">▦</button>
         </div>
 
-
         <div class="side">
-
-          <button class="circle small">
-            ▦
-          </button>
-
-          <button class="circle" id="nextW">
-            →
-          </button>
-
+          <button class="circle small">▦</button>
+          <button class="circle" id="nextW">→</button>
         </div>
 
       </div>
-
 
       <div class="week" id="weekGrid"></div>
 
     </div>
 
   </section>
-
-
 
   <!-- MONTH -->
 
@@ -645,46 +581,24 @@ body{
       <div class="bluebar">
 
         <div class="side">
-
-          <button class="circle" id="prevM">
-            ←
-          </button>
-
-          <button class="circle small">
-            ▦
-          </button>
-
+          <button class="circle" id="prevM">←</button>
+          <button class="circle small">▦</button>
         </div>
 
-
         <div class="side">
-
-          <button class="circle small">
-            ▦
-          </button>
-
-          <button class="circle" id="nextM">
-            →
-          </button>
-
+          <button class="circle small">▦</button>
+          <button class="circle" id="nextM">→</button>
         </div>
 
       </div>
 
-
       <div class="datebar" id="monthTitle"></div>
-
-
       <div class="monthhead" id="monthHead"></div>
-
-
       <div class="monthgrid" id="monthGrid"></div>
 
     </div>
 
   </section>
-
-
 
   <!-- SEMESTER -->
 
@@ -693,25 +607,16 @@ body{
     <div class="box">
 
       <div class="bluebar">
-
         <div class="side">
-
-          <button class="circle small">
-            ▦
-          </button>
-
+          <button class="circle small">▦</button>
         </div>
-
       </div>
-
 
       <div class="sem" id="semesterList"></div>
 
     </div>
 
   </section>
-
-
 
   <!-- FOOTER -->
 
@@ -722,18 +627,15 @@ body{
       September 2026
     </div>
 
-
     <div class="cmis">
       cmis<span>go</span><i>●</i>
     </div>
-
 
     <div>
       Accessibility statement
       &nbsp;&nbsp;&nbsp;
       About
     </div>
-
 
     <div class="copy">
       © Copyright - Advanced Computer Software Group Ltd All Rights Reserved.<br>
@@ -744,49 +646,29 @@ body{
 
 </main>
 
-
-
 <script>
 
-/* =========================================================
-   SEMESTER DATES
-========================================================= */
+/* SEMESTER DATES */
 
 const start = new Date(2026,8,17);
-
 const regularEnd = new Date(2026,11,18);
 
-
-
-/* =========================================================
-   OCCASIONAL EXTRA CLASSES
-========================================================= */
+/* OCCASIONAL EXTRA CLASSES */
 
 const extraEvents = [
 
   ['2026-09-24','09:30','11:00','Extra class','extra'],
-
   ['2026-10-02','10:00','12:00','Additional class','extra'],
-
   ['2026-10-14','13:00','15:00','Additional class','extra'],
-
   ['2026-10-29','09:00','11:00','Extra class','extra'],
-
   ['2026-11-06','11:00','13:00','Additional class','extra'],
-
   ['2026-11-19','15:30','17:00','Extra class','extra'],
-
   ['2026-12-03','10:00','12:00','Additional class','extra'],
-
   ['2026-12-11','13:30','15:00','Extra class','extra']
 
 ];
 
-
-
-/* =========================================================
-   DATE HELPERS
-========================================================= */
+/* DATE HELPERS */
 
 function dkey(d){
 
@@ -798,15 +680,12 @@ function dkey(d){
 
 }
 
-
 function parseKey(s){
 
   let [y,m,d]=s.split('-').map(Number);
-
   return new Date(y,m-1,d);
 
 }
-
 
 function fmt(
   d,
@@ -818,65 +697,44 @@ function fmt(
   }
 ){
 
-  return d.toLocaleDateString(
-    'en-GB',
-    opt
-  );
+  return d.toLocaleDateString('en-GB',opt);
 
 }
-
 
 function timeMin(s){
 
   let [h,m]=s.split(':').map(Number);
-
   return h*60+m;
 
 }
 
-
 function clock(h){
 
   if(h===12) return '12PM';
-
   if(h>12) return (h-12)+'PM';
-
   return h+'AM';
 
 }
 
-
-
-/* =========================================================
-   EVENTS FOR EACH DATE
-========================================================= */
+/* EVENTS FOR EACH DATE */
 
 function eventsFor(d){
 
   const key=dkey(d);
-
   const out=[];
-
 
   /* WELCOME & INDUCTION */
 
   if(key==='2026-09-17'){
 
     out.push({
-
       start:'14:00',
-
       end:'15:00',
-
       title:'Welcome & Induction',
-
       type:'induction'
-
     });
 
   }
-
-
 
   /* REGULAR CLASSES */
 
@@ -884,15 +742,9 @@ function eventsFor(d){
 
     const dow=d.getDay();
 
-
     /* EVERY MONDAY */
 
     if(dow===1){
-
-      /*
-        20% of Mondays finish at 4:30.
-        Using every 5th Monday gives exactly 20%.
-      */
 
       let mondayIndex=0;
 
@@ -913,50 +765,35 @@ function eventsFor(d){
       out.push({
 
         start:'15:00',
-
         end:finish430 ? '16:30' : '17:00',
-
         title:'Regular class',
-
         type:'regular'
 
       });
 
     }
 
-
-    /* EVERY WEDNESDAY — ALL FINISH 5:30 */
+    /* EVERY WEDNESDAY */
 
     if(dow===3){
 
       out.push({
 
         start:'14:00',
-
         end:key==='2026-10-07' ? '18:00' : '17:30',
-
         title:'Regular class',
-
         type:'regular'
 
       });
 
     }
 
-
     /* SOME THURSDAYS */
 
     if(
       dow===4 &&
-      Math.floor(
-        (d.getDate()+d.getMonth())/3
-      )%2===0
+      Math.floor((d.getDate()+d.getMonth())/3)%2===0
     ){
-
-      /*
-        40% of Thursday classes finish at 4:30.
-        Using 2 out of every 5 qualifying Thursdays.
-      */
 
       let thursdayIndex=0;
 
@@ -968,9 +805,7 @@ function eventsFor(d){
 
         if(
           x.getDay()===4 &&
-          Math.floor(
-            (x.getDate()+x.getMonth())/3
-          )%2===0
+          Math.floor((x.getDate()+x.getMonth())/3)%2===0
         ){
 
           thursdayIndex++;
@@ -984,11 +819,8 @@ function eventsFor(d){
       out.push({
 
         start:'14:00',
-
         end:finish430 ? '16:30' : '17:00',
-
         title:'Regular class',
-
         type:'regular'
 
       });
@@ -996,8 +828,6 @@ function eventsFor(d){
     }
 
   }
-
-
 
   /* EXTRA CLASSES */
 
@@ -1008,11 +838,8 @@ function eventsFor(d){
       out.push({
 
         start:e[1],
-
         end:e[2],
-
         title:e[3],
-
         type:e[4]
 
       });
@@ -1021,21 +848,15 @@ function eventsFor(d){
 
   });
 
-
   return out;
 
 }
 
-
-
-/* =========================================================
-   IMPORTANT:
-   OPEN ON THE REAL DATE WHEN THE SITE IS VISITED
-========================================================= */
+/* OPEN ON THE REAL CURRENT DATE */
 
 function getToday(){
 
-  const today = new Date();
+  const today=new Date();
 
   return new Date(
     today.getFullYear(),
@@ -1045,145 +866,93 @@ function getToday(){
 
 }
 
+let current=getToday();
 
-let current = getToday();
-
-
-let monthCursor = new Date(
+let monthCursor=new Date(
   current.getFullYear(),
   current.getMonth(),
   1
 );
-
-
 
 const hours=[
   8,9,10,11,12,13,14,
   15,16,17,18,19,20,21
 ];
 
-
-
-/* =========================================================
-   DAY VIEW
-========================================================= */
+/* DAY VIEW */
 
 function renderDay(){
 
-  document.getElementById(
-    'dayDate'
-  ).textContent=
+  document.getElementById('dayDate').textContent=
+    fmt(current,{
+      weekday:'short',
+      day:'numeric',
+      month:'short',
+      year:'numeric'
+    });
 
-    fmt(
-      current,
-      {
-        weekday:'short',
-        day:'numeric',
-        month:'short',
-        year:'numeric'
-      }
-    );
-
-
-  document.getElementById(
-    'times'
-  ).innerHTML=
-
+  document.getElementById('times').innerHTML=
     hours.map(h=>`
-
-      <div class="time">
-        ${clock(h)}
-      </div>
-
+      <div class="time">${clock(h)}</div>
     `).join('');
-
 
   const ev=eventsFor(current);
 
-
-  document.getElementById(
-    'hours'
-  ).innerHTML=
+  document.getElementById('hours').innerHTML=
 
     ev.length
 
-      ?
+    ?
 
-      ev.map(e=>{
+    ev.map(e=>{
 
-        const top=
-          (timeMin(e.start)-8*60)*2;
+      const top=(timeMin(e.start)-8*60)*2;
+      const height=(timeMin(e.end)-timeMin(e.start))*2;
 
+      return `
 
-        const height=
-          (timeMin(e.end)-timeMin(e.start))*2;
+        <div
+          class="event ${e.type}"
+          style="top:${top}px;height:${Math.max(height,30)}px"
+        >
 
+          <b>${e.title}</b>
 
-        return `
+          <span>${e.start}–${e.end}</span>
 
-          <div
-            class="event ${e.type}"
-            style="
-              top:${top}px;
-              height:${Math.max(height,30)}px
-            "
-          >
+        </div>
 
-            <b>
-              ${e.title}
-            </b>
+      `;
 
-            <span>
-              ${e.start}–${e.end}
-            </span>
+    }).join('')
 
-          </div>
+    :
 
-        `;
-
-      }).join('')
-
-      :
-
-      '<div class="empty">No timetabled events</div>';
+    '<div class="empty">No timetabled events</div>';
 
 }
 
-
-
-/* =========================================================
-   WEEK VIEW
-========================================================= */
+/* WEEK VIEW */
 
 function renderWeek(){
 
   let monday=new Date(current);
 
-
   monday.setDate(
-    current.getDate()-
-    (current.getDay()+6)%7
+    current.getDate()-(current.getDay()+6)%7
   );
-
 
   const names=[
     'Mon','Tue','Wed',
     'Thu','Fri','Sat','Sun'
   ];
 
-
-  let head=
-    '<div class="wktime"></div>';
-
+  let head='<div class="wktime"></div>';
 
   head+=names.map((n,i)=>{
 
     let x=new Date(monday);
-
-    x.setDate(
-      monday.getDate()+i
-    );
-
+    x.setDate(monday.getDate()+i);
 
     return `
 
@@ -1192,14 +961,8 @@ function renderWeek(){
         ${n}
 
         <span>
-
           ${x.getDate()}
-
-          ${x.toLocaleDateString(
-            'en-GB',
-            {month:'short'}
-          )}
-
+          ${x.toLocaleDateString('en-GB',{month:'short'})}
         </span>
 
       </div>
@@ -1208,34 +971,21 @@ function renderWeek(){
 
   }).join('');
 
-
   let body=
-
     '<div class="wktime">'+
 
     hours.map(h=>`
-
-      <div class="time">
-        ${clock(h)}
-      </div>
-
+      <div class="time">${clock(h)}</div>
     `).join('')+
 
     '</div>';
 
-
-
   for(let i=0;i<7;i++){
 
     let x=new Date(monday);
-
-    x.setDate(
-      monday.getDate()+i
-    );
-
+    x.setDate(monday.getDate()+i);
 
     let ev=eventsFor(x);
-
 
     body+=`
 
@@ -1243,31 +993,19 @@ function renderWeek(){
 
         ${ev.map(e=>{
 
-          let top=
-            (timeMin(e.start)-480)*2;
-
-
-          let h=
-            (timeMin(e.end)-timeMin(e.start))*2;
-
+          let top=(timeMin(e.start)-480)*2;
+          let h=(timeMin(e.end)-timeMin(e.start))*2;
 
           return `
 
             <div
               class="event ${e.type}"
-              style="
-                top:${top}px;
-                height:${Math.max(h,28)}px
-              "
+              style="top:${top}px;height:${Math.max(h,28)}px"
             >
 
-              <b>
-                ${e.title}
-              </b>
+              <b>${e.title}</b>
 
-              <span>
-                ${e.start}–${e.end}
-              </span>
+              <span>${e.start}–${e.end}</span>
 
             </div>
 
@@ -1281,82 +1019,49 @@ function renderWeek(){
 
   }
 
-
-  document.getElementById(
-    'weekGrid'
-  ).innerHTML=head+body;
+  document.getElementById('weekGrid').innerHTML=head+body;
 
 }
 
-
-
-/* =========================================================
-   MONTH VIEW
-========================================================= */
+/* MONTH VIEW */
 
 function renderMonth(){
 
-  document.getElementById(
-    'monthTitle'
-  ).textContent=
-
-    monthCursor.toLocaleDateString(
-      'en-GB',
-      {
-        month:'long',
-        year:'numeric'
-      }
-    );
-
+  document.getElementById('monthTitle').textContent=
+    monthCursor.toLocaleDateString('en-GB',{
+      month:'long',
+      year:'numeric'
+    });
 
   const names=[
     'Mon','Tue','Wed',
     'Thu','Fri','Sat','Sun'
   ];
 
+  document.getElementById('monthHead').innerHTML=
+    names.map(x=>`<div>${x}</div>`).join('');
 
-  document.getElementById(
-    'monthHead'
-  ).innerHTML=
+  let first=(monthCursor.getDay()+6)%7;
 
-    names.map(
-      x=>`<div>${x}</div>`
-    ).join('');
+  let days=new Date(
+    monthCursor.getFullYear(),
+    monthCursor.getMonth()+1,
+    0
+  ).getDate();
 
-
-  let first=
-    (monthCursor.getDay()+6)%7;
-
-
-  let days=
-    new Date(
-      monthCursor.getFullYear(),
-      monthCursor.getMonth()+1,
-      0
-    ).getDate();
-
-
-  let prev=
-    new Date(
-      monthCursor.getFullYear(),
-      monthCursor.getMonth(),
-      0
-    ).getDate();
-
+  let prev=new Date(
+    monthCursor.getFullYear(),
+    monthCursor.getMonth(),
+    0
+  ).getDate();
 
   let cells=[];
-
-
 
   for(let i=0;i<42;i++){
 
     let num=i-first+1;
-
     let date;
-
     let other=false;
-
-
 
     if(num<1){
 
@@ -1392,38 +1097,22 @@ function renderMonth(){
 
     }
 
-
-
     let ev=eventsFor(date);
-
-
 
     cells.push(`
 
-      <div
-        class="
-          cell
-          ${other?'other':''}
-          ${
-            dkey(date)===dkey(new Date())
-            ?'today'
-            :''
-          }
-        "
-      >
+      <div class="
+        cell
+        ${other?'other':''}
+        ${dkey(date)===dkey(new Date())?'today':''}
+      ">
 
-        <div class="num">
-          ${date.getDate()}
-        </div>
-
+        <div class="num">${date.getDate()}</div>
 
         ${ev.map(e=>`
 
           <div class="pill ${e.type}">
-
-            ${e.start}–${e.end}
-            ${e.title}
-
+            ${e.start}–${e.end} ${e.title}
           </div>
 
         `).join('')}
@@ -1434,64 +1123,44 @@ function renderMonth(){
 
   }
 
-
-  document.getElementById(
-    'monthGrid'
-  ).innerHTML=cells.join('');
+  document.getElementById('monthGrid').innerHTML=cells.join('');
 
 }
 
-
-
-/* =========================================================
-   SEMESTER VIEW
-========================================================= */
+/* SEMESTER VIEW */
 
 function renderSemester(){
 
   let all=[];
 
-
   for(
     let d=new Date(start);
     d<=regularEnd;
-    d.setDate(
-      d.getDate()+1
-    )
+    d.setDate(d.getDate()+1)
   ){
 
     eventsFor(d).forEach(e=>{
 
       all.push({
-
         date:new Date(d),
-
         ...e
-
       });
 
     });
 
   }
 
-
   all.sort(
     (a,b)=>
       a.date-b.date ||
-      timeMin(a.start)-
-      timeMin(b.start)
+      timeMin(a.start)-timeMin(b.start)
   );
 
-
-  document.getElementById(
-    'semesterList'
-  ).innerHTML=
+  document.getElementById('semesterList').innerHTML=
 
     `
 
-      <h2>
-        Semester timetable
-      </h2>
+      <h2>Semester timetable</h2>
 
       <p>
         17 September 2026 –
@@ -1508,48 +1177,33 @@ function renderSemester(){
 
         <div class="semdate">
 
-          ${fmt(
-            e.date,
-            {
-              weekday:'short',
-              day:'numeric',
-              month:'short'
-            }
-          )}
+          ${fmt(e.date,{
+            weekday:'short',
+            day:'numeric',
+            month:'short'
+          })}
 
         </div>
-
 
         <div>
 
-          <b>
-            ${e.title}
-          </b>
+          <b>${e.title}</b>
 
           <br>
 
-          <small>
-            ${e.start}–${e.end}
-          </small>
+          <small>${e.start}–${e.end}</small>
 
         </div>
-
 
         <div class="tag ${e.type}">
 
           ${
             e.type==='induction'
-
               ? 'Welcome & Induction'
-
               : e.type==='extra'
-
                 ? 'Occasional extra'
-
                 : e.end==='17:30'
-
                   ? 'Extended session'
-
                   : 'Regular class'
           }
 
@@ -1561,11 +1215,7 @@ function renderSemester(){
 
 }
 
-
-
-/* =========================================================
-   VIEW SWITCHING
-========================================================= */
+/* VIEW SWITCHING */
 
 function show(view){
 
@@ -1576,161 +1226,97 @@ function show(view){
     'semester'
   ].forEach(v=>{
 
-    document
-      .getElementById(v)
-      .classList
-      .toggle(
-        'hidden',
-        v!==view
-      );
+    document.getElementById(v).classList.toggle(
+      'hidden',
+      v!==view
+    );
 
   });
 
+  document.querySelectorAll('.btn[data-view]').forEach(b=>{
 
-  document
-    .querySelectorAll(
-      '.btn[data-view]'
-    )
-    .forEach(b=>{
+    b.classList.toggle(
+      'active',
+      b.dataset.view===view
+    );
 
-      b.classList.toggle(
-        'active',
-        b.dataset.view===view
-      );
-
-    });
+  });
 
 }
 
+/* VIEW BUTTONS */
 
+document.querySelectorAll('.btn[data-view]').forEach(b=>{
 
-/* =========================================================
-   VIEW BUTTONS
-========================================================= */
+  b.onclick=()=>{
+    show(b.dataset.view);
+  };
 
-document
-  .querySelectorAll(
-    '.btn[data-view]'
-  )
-  .forEach(b=>{
+});
 
-    b.onclick=()=>{
+/* DAY NAVIGATION */
 
-      show(b.dataset.view);
+document.getElementById('prev').onclick=()=>{
 
-    };
-
-  });
-
-
-
-/* =========================================================
-   DAY NAVIGATION
-========================================================= */
-
-document.getElementById(
-  'prev'
-).onclick=()=>{
-
-  current.setDate(
-    current.getDate()-1
-  );
+  current.setDate(current.getDate()-1);
 
   renderDay();
   renderWeek();
 
 };
 
+document.getElementById('next').onclick=()=>{
 
-document.getElementById(
-  'next'
-).onclick=()=>{
-
-  current.setDate(
-    current.getDate()+1
-  );
+  current.setDate(current.getDate()+1);
 
   renderDay();
   renderWeek();
 
 };
 
+/* WEEK NAVIGATION */
 
+document.getElementById('prevW').onclick=()=>{
 
-/* =========================================================
-   WEEK NAVIGATION
-========================================================= */
-
-document.getElementById(
-  'prevW'
-).onclick=()=>{
-
-  current.setDate(
-    current.getDate()-7
-  );
+  current.setDate(current.getDate()-7);
 
   renderWeek();
   renderDay();
 
 };
 
+document.getElementById('nextW').onclick=()=>{
 
-document.getElementById(
-  'nextW'
-).onclick=()=>{
-
-  current.setDate(
-    current.getDate()+7
-  );
+  current.setDate(current.getDate()+7);
 
   renderWeek();
   renderDay();
 
 };
 
+/* MONTH NAVIGATION */
 
+document.getElementById('prevM').onclick=()=>{
 
-/* =========================================================
-   MONTH NAVIGATION
-========================================================= */
-
-document.getElementById(
-  'prevM'
-).onclick=()=>{
-
-  monthCursor.setMonth(
-    monthCursor.getMonth()-1
-  );
+  monthCursor.setMonth(monthCursor.getMonth()-1);
 
   renderMonth();
 
 };
 
+document.getElementById('nextM').onclick=()=>{
 
-document.getElementById(
-  'nextM'
-).onclick=()=>{
-
-  monthCursor.setMonth(
-    monthCursor.getMonth()+1
-  );
+  monthCursor.setMonth(monthCursor.getMonth()+1);
 
   renderMonth();
 
 };
 
+/* TODAY BUTTON */
 
-
-/* =========================================================
-   TODAY BUTTON
-========================================================= */
-
-document.getElementById(
-  'today'
-).onclick=()=>{
+document.getElementById('today').onclick=()=>{
 
   current=getToday();
-
 
   monthCursor=new Date(
     current.getFullYear(),
@@ -1738,28 +1324,20 @@ document.getElementById(
     1
   );
 
-
   show('day');
 
   render();
 
 };
 
+/* DATE PICKER */
 
-
-/* =========================================================
-   DATE PICKER
-========================================================= */
-
-document.getElementById(
-  'pick'
-).onclick=()=>{
+document.getElementById('pick').onclick=()=>{
 
   let x=prompt(
     'Enter a date (YYYY-MM-DD):',
     dkey(current)
   );
-
 
   if(
     x &&
@@ -1768,16 +1346,13 @@ document.getElementById(
 
     current=parseKey(x);
 
-
     monthCursor=new Date(
       current.getFullYear(),
       current.getMonth(),
       1
     );
 
-
     renderDay();
-
     renderWeek();
 
     show('day');
@@ -1786,44 +1361,26 @@ document.getElementById(
 
 };
 
+/* CALENDAR BUTTON */
 
-
-/* =========================================================
-   CALENDAR BUTTON
-========================================================= */
-
-document.getElementById(
-  'toWeek'
-).onclick=()=>{
+document.getElementById('toWeek').onclick=()=>{
 
   show('week');
 
 };
 
-
-
-/* =========================================================
-   RENDER EVERYTHING
-========================================================= */
+/* RENDER EVERYTHING */
 
 function render(){
 
   renderDay();
-
   renderWeek();
-
   renderMonth();
-
   renderSemester();
 
 }
 
-
-
-/* =========================================================
-   INITIAL LOAD
-   ALWAYS START ON THE REAL CURRENT DAY
-========================================================= */
+/* INITIAL LOAD */
 
 show('day');
 
@@ -1833,4 +1390,3 @@ render();
 
 </body>
 </html>
-
